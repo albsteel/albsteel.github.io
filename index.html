@@ -1,0 +1,1203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探索母亲的花园_家庭园艺记录与四季花境_母亲花园里的植物与故事</title>
+<meta name="description" content="探索母亲的花园，记录一座家庭庭院里的四季花境、种植笔记与植物故事，包含花卉品种档案、月度养护清单、土壤与修剪技巧、园丁访谈与实拍图集，适合喜欢家庭园艺与记忆花园的读者长期翻阅。">
+<meta name="keywords" content="家庭园艺记录,四季花境,花卉品种档案,庭院养护清单,母亲花园故事">
+<style>
+:root{
+  --green-900:#1f3a2b;
+  --green-700:#2f5c3f;
+  --green-500:#4a8a5c;
+  --green-300:#8fbf9c;
+  --green-100:#e4efe2;
+  --cream:#faf6ee;
+  --cream-2:#f3ecdf;
+  --rose:#b8566b;
+  --rose-soft:#f3dfe3;
+  --gold:#c79a4b;
+  --ink:#22281f;
+  --ink-2:#4a5147;
+  --ink-3:#6f776b;
+  --line:#dcd6c7;
+  --shadow:0 2px 10px rgba(31,58,43,.07);
+  --shadow-lg:0 10px 30px rgba(31,58,43,.12);
+  --radius:14px;
+  --radius-sm:8px;
+  --sticky-h:104px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);
+  background:var(--cream);line-height:1.75;font-size:15.5px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--green-700);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.3em}
+li{margin-bottom:.35em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+
+/* ===== 吸顶公告条 ===== */
+.announce{
+  background:linear-gradient(90deg,var(--green-900),var(--green-700));
+  color:#eaf3e6;font-size:13.5px;position:sticky;top:0;z-index:60;
+}
+.announce .wrap{
+  max-width:1360px;margin:0 auto;padding:7px 20px;display:flex;gap:14px;
+  align-items:center;flex-wrap:wrap;
+}
+.announce b{color:#fff;font-weight:600}
+.announce .tag{
+  background:var(--gold);color:#2b1f05;font-weight:700;font-size:11.5px;
+  padding:1px 8px;border-radius:20px;letter-spacing:.5px;white-space:nowrap;
+}
+.announce .a-links{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
+.announce .a-links a{color:#cfe4c7;font-size:13px}
+.announce .a-links a:hover{color:#fff}
+
+/* ===== 页头 ===== */
+.site-head{
+  position:sticky;top:34px;z-index:55;
+  background:rgba(250,246,238,.96);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1360px;margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand svg{width:38px;height:38px;flex:0 0 auto}
+.brand .bname{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--green-900);letter-spacing:.5px}
+.brand .bsub{display:block;font-size:11px;color:var(--ink-3);letter-spacing:1.5px;font-family:var(--font);font-weight:400}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;flex:1 1 auto}
+.main-nav a{
+  padding:6px 11px;border-radius:20px;font-size:14px;color:var(--ink-2);
+  white-space:nowrap;
+}
+.main-nav a:hover{background:var(--green-100);color:var(--green-900);text-decoration:none}
+.head-tools{display:flex;gap:8px;align-items:center;flex:0 0 auto}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:20px;
+  padding:6px 12px 6px 32px;font-size:13.5px;font-family:inherit;width:170px;
+  color:var(--ink);transition:.2s;
+}
+.search-box input:focus{width:210px;border-color:var(--green-500);outline:none}
+.search-box .ico{position:absolute;left:10px;width:15px;height:15px;fill:var(--ink-3);pointer-events:none}
+.btn-ghost{
+  border:1px solid var(--green-500);color:var(--green-700);background:transparent;
+  padding:5px 14px;border-radius:20px;font-size:13.5px;font-family:inherit;cursor:pointer;
+}
+.btn-ghost:hover{background:var(--green-100);text-decoration:none}
+
+/* ===== 布局 ===== */
+.container{max-width:1360px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;grid-template-columns:200px minmax(0,1fr) 290px;
+  gap:28px;align-items:start;padding:26px 0 40px;
+}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 12px)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;border-radius:var(--radius);
+  background:linear-gradient(135deg,#e9f1e3 0%,#f7f1e4 55%,#f2e3e6 100%);
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  padding:38px 36px 34px;margin-bottom:26px;
+}
+.hero::after{
+  content:"";position:absolute;right:-60px;bottom:-80px;width:320px;height:320px;
+  border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(74,138,92,.18),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:30px;align-items:center;position:relative;z-index:1}
+.hero-tag{
+  display:inline-block;font-size:12px;letter-spacing:2px;color:var(--green-700);
+  background:#fff;border:1px solid var(--green-300);padding:3px 12px;border-radius:20px;margin-bottom:14px;
+}
+.hero h1{
+  font-family:var(--serif);font-size:clamp(30px,4.2vw,46px);color:var(--green-900);
+  letter-spacing:1px;margin-bottom:14px;
+}
+.hero h1 em{font-style:normal;color:var(--rose);position:relative}
+.hero-lead{font-size:15.5px;color:var(--ink-2);max-width:560px;margin-bottom:20px}
+.hero-lead strong{color:var(--green-900)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.btn-primary{
+  background:var(--green-700);color:#fff;padding:9px 22px;border-radius:24px;
+  font-size:14.5px;box-shadow:0 4px 14px rgba(47,92,63,.28);border:none;cursor:pointer;font-family:inherit;
+}
+.btn-primary:hover{background:var(--green-900);text-decoration:none;color:#fff}
+.btn-line{
+  border:1px solid var(--green-700);color:var(--green-700);padding:8px 20px;
+  border-radius:24px;font-size:14.5px;background:#fff;
+}
+.btn-line:hover{background:var(--green-100);text-decoration:none}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;font-size:13px;color:var(--ink-3)}
+.hero-stats b{display:block;font-family:var(--serif);font-size:21px;color:var(--green-700);line-height:1.2}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 8px 20px rgba(31,58,43,.12))}
+
+/* ===== 左频道栏 ===== */
+.side-left{position:sticky;top:calc(var(--sticky-h) + 12px)}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.panel + .panel{margin-top:18px}
+.panel-head{
+  padding:12px 16px;border-bottom:1px solid var(--line);
+  font-size:13.5px;font-weight:700;color:var(--green-900);letter-spacing:1px;
+  background:var(--cream-2);display:flex;align-items:center;gap:8px;
+}
+.panel-head::before{content:"";width:4px;height:14px;background:var(--green-500);border-radius:2px}
+.chan-list{list-style:none;margin:0;padding:8px}
+.chan-list a{
+  display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:var(--radius-sm);
+  font-size:14px;color:var(--ink-2);
+}
+.chan-list a:hover{background:var(--green-100);color:var(--green-900);text-decoration:none}
+.chan-list .dot{width:6px;height:6px;border-radius:50%;background:var(--green-300);flex:0 0 auto}
+.chan-list a:hover .dot{background:var(--green-700)}
+
+/* ===== 主栏通用板块 ===== */
+.section{margin-bottom:34px}
+.sec-head{margin-bottom:16px}
+.sec-kicker{font-size:12px;letter-spacing:2px;color:var(--rose);font-weight:600;margin-bottom:4px}
+.sec-head h2{
+  font-family:var(--serif);font-size:23px;color:var(--green-900);letter-spacing:.5px;
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+}
+.sec-head h2 .sub{font-family:var(--font);font-size:13px;color:var(--ink-3);font-weight:400;letter-spacing:0}
+.sec-intro{font-size:14px;color:var(--ink-3);margin-top:6px;max-width:760px}
+
+/* 概览 */
+.overview{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow);
+}
+.overview p{color:var(--ink-2);font-size:15px}
+.overview p:last-child{margin-bottom:0}
+.overview .lead-word{font-family:var(--serif);font-size:17px;color:var(--green-900);font-weight:700}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--green-100)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .badge{
+  position:absolute;left:10px;top:10px;background:rgba(31,58,43,.85);color:#fff;
+  font-size:11.5px;padding:2px 9px;border-radius:12px;letter-spacing:.5px;
+}
+.card .hot{
+  position:absolute;right:10px;bottom:10px;background:rgba(250,246,238,.92);
+  color:var(--rose);font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:12px;
+}
+.card-body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:15.5px;color:var(--green-900);margin-bottom:7px;line-height:1.45}
+.card-body .desc{font-size:13.5px;color:var(--ink-2);flex:1;margin-bottom:10px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{
+  font-size:11.5px;color:var(--green-700);background:var(--green-100);
+  padding:1px 8px;border-radius:10px;white-space:nowrap;
+}
+.tag.rose{background:var(--rose-soft);color:var(--rose)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:9px}
+
+/* 最新更新列表 */
+.updates{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.upd-row{
+  display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:11px 18px;border-bottom:1px solid #efeade;font-size:14px;
+}
+.upd-row:last-child{border-bottom:none}
+.upd-row:hover{background:var(--cream-2)}
+.upd-time{font-size:12.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.upd-main b{color:var(--green-900);font-weight:600}
+.upd-main span{color:var(--ink-2)}
+.upd-type{font-size:11.5px;color:var(--rose);border:1px solid var(--rose-soft);background:var(--rose-soft);padding:1px 8px;border-radius:10px;white-space:nowrap}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 14px 12px;display:block;transition:.2s;
+}
+.cat-item:hover{border-color:var(--green-500);background:var(--green-100);text-decoration:none;transform:translateY(-2px)}
+.cat-item b{display:block;font-size:14.5px;color:var(--green-900);margin-bottom:3px}
+.cat-item span{font-size:12px;color:var(--ink-3);line-height:1.5;display:block}
+.cat-item .cnt{font-size:11.5px;color:var(--rose);margin-top:6px;display:block}
+
+/* 深度解析 */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;box-shadow:var(--shadow);
+}
+.article h3{
+  font-family:var(--serif);font-size:18.5px;color:var(--green-900);
+  margin:24px 0 10px;padding-left:12px;border-left:4px solid var(--green-500);
+}
+.article h3:first-of-type{margin-top:18px}
+.article p{color:var(--ink-2);font-size:15px}
+.article ul{color:var(--ink-2);font-size:14.5px}
+.article li b{color:var(--green-900)}
+.article .note{
+  background:var(--cream-2);border-left:3px solid var(--gold);padding:12px 16px;
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:14px;color:var(--ink-2);margin:16px 0;
+}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.compare-panel{border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 16px;background:var(--cream)}
+.compare-panel h4{font-size:14.5px;color:var(--green-900);margin-bottom:8px}
+.compare-panel ul{margin-bottom:0;font-size:13.5px;padding-left:1.1em}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px 16px 52px;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:16px;top:16px;width:26px;height:26px;border-radius:50%;
+  background:var(--green-700);color:#fff;font-size:13px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+}
+.step h4{font-size:14.5px;color:var(--green-900);margin-bottom:5px}
+.step p{font-size:13.5px;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.faq details{border-bottom:1px solid #efeade}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:14px 20px;font-size:14.5px;font-weight:600;color:var(--green-900);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--green-500);font-size:17px;font-weight:400;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:var(--cream-2)}
+.faq .a{padding:0 20px 16px;font-size:14px;color:var(--ink-2)}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 15px;box-shadow:var(--shadow);
+}
+.cmt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;background:var(--green-300);
+  color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;font-weight:700;
+}
+.cmt-top b{font-size:13.5px;color:var(--green-900);font-weight:600}
+.cmt-top time{font-size:11.5px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:13.5px;color:var(--ink-2);margin:0}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:10px;box-shadow:var(--shadow);
+}
+.news img{width:96px;height:72px;object-fit:cover;border-radius:6px}
+.news h4{font-size:14px;color:var(--green-900);margin-bottom:4px;line-height:1.4}
+.news p{font-size:12.5px;color:var(--ink-3);margin:0 0 4px;line-height:1.55}
+.news time{font-size:11.5px;color:var(--rose)}
+
+/* 推荐标签索引 */
+.reco{display:flex;flex-wrap:wrap;gap:9px}
+.reco a{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:6px 15px;font-size:13.5px;color:var(--ink-2);box-shadow:var(--shadow);
+}
+.reco a:hover{border-color:var(--green-500);background:var(--green-100);color:var(--green-900);text-decoration:none}
+.reco a b{color:var(--green-700);font-weight:600}
+
+/* 时间线 */
+.timeline{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow)}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--green-300)}
+.tl li{position:relative;padding-bottom:18px;font-size:14px;color:var(--ink-2)}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{
+  content:"";position:absolute;left:-29px;top:5px;width:11px;height:11px;border-radius:50%;
+  background:var(--cream);border:2px solid var(--green-500);
+}
+.tl li b{color:var(--green-900);display:block;font-size:14.5px}
+.tl li time{font-size:12px;color:var(--rose);display:block;margin-bottom:2px;font-variant-numeric:tabular-nums}
+
+/* 右栏 */
+.side-right{position:sticky;top:calc(var(--sticky-h) + 12px)}
+.rank-list{list-style:none;margin:0;padding:10px 14px 14px;counter-reset:rk}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:10px;align-items:flex-start;
+  padding:8px 0;border-bottom:1px dashed #eee7d8;font-size:13.5px;
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li::before{
+  content:counter(rk);font-family:var(--serif);font-size:15px;font-weight:700;
+  color:var(--ink-3);flex:0 0 20px;text-align:center;line-height:1.5;
+}
+.rank-list li:nth-child(-n+3)::before{color:var(--rose)}
+.rank-list a{color:var(--ink-2);display:block}
+.rank-list a:hover{color:var(--green-900);text-decoration:none}
+.rank-list .r-meta{font-size:11.5px;color:var(--ink-3);display:block}
+.mini-gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+.mini-gallery figure{margin:0;position:relative}
+.mini-gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.mini-gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;font-size:10.5px;color:#fff;
+  background:linear-gradient(transparent,rgba(31,58,43,.82));padding:12px 6px 5px;border-radius:0 0 6px 6px;
+}
+.note-box{padding:14px 16px;font-size:13px;color:var(--ink-2)}
+.note-box p{margin-bottom:.6em}
+.note-box p:last-child{margin-bottom:0}
+.note-box b{color:var(--green-900)}
+
+/* 无结果 */
+.no-result{
+  display:none;padding:16px;background:var(--rose-soft);color:var(--rose);
+  border-radius:var(--radius-sm);font-size:14px;margin-bottom:16px;
+}
+.no-result.on{display:block}
+.hidden{display:none!important}
+
+/* 页尾 */
+.site-foot{background:var(--green-900);color:#c9d8c6;margin-top:20px;font-size:14px}
+.foot-inner{max-width:1360px;margin:0 auto;padding:38px 20px 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+.foot-brand .fb-name{font-family:var(--serif);font-size:19px;color:#fff;margin-bottom:8px;display:flex;align-items:center;gap:9px}
+.foot-brand .fb-name svg{width:28px;height:28px}
+.foot-brand p{font-size:13px;color:#a8bda5;line-height:1.7;margin-bottom:8px}
+.foot-col h4{font-size:13.5px;color:#fff;margin-bottom:10px;letter-spacing:1px}
+.foot-col ul{list-style:none;padding:0;margin:0}
+.foot-col li{margin-bottom:6px}
+.foot-col a{color:#a8bda5;font-size:13px}
+.foot-col a:hover{color:#fff;text-decoration:none}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:14px 20px;text-align:center;font-size:12.5px;color:#8ba588;max-width:1360px;margin:0 auto}
+.foot-bottom span{margin:0 6px}
+
+@media(max-width:1200px){
+  .layout{grid-template-columns:180px minmax(0,1fr)}
+  .side-right{display:none}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:420px;margin:0 auto}
+  .foot-inner{grid-template-columns:1fr 1fr}
+  .comments{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+  :root{--sticky-h:132px}
+  .layout{grid-template-columns:1fr;gap:22px;padding-top:18px}
+  .side-left{position:static}
+  .main-nav{order:3;flex-basis:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .head-tools{order:2;margin-left:auto}
+  .search-box input{width:120px}
+  .search-box input:focus{width:150px}
+  .hero{padding:26px 20px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .upd-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .upd-time{grid-column:1/-1;font-size:11.5px}
+  .foot-inner{grid-template-columns:1fr}
+  .article{padding:20px 18px}
+  .announce .a-links{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" id="announce">
+  <div class="wrap">
+    <span class="tag">本周更新</span>
+    <span><b>11 月 25 日</b> 新增「晚秋菊与绣球修剪记录」「银叶女贞扦插成活率对照」两篇花园笔记</span>
+    <span class="a-links">
+      <a href="/#updates">全部更新</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#faq">常见问题</a>
+    </span>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="/#top" aria-label="探索母亲的花园 首页">
+      <svg viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="#e4efe2"/>
+        <path d="M24 40V22" stroke="#2f5c3f" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 26c-6 0-10-4-10-9 5-1 10 2 10 9z" fill="#4a8a5c"/>
+        <path d="M24 22c6-1 10-5 9-10-5-1-9 3-9 10z" fill="#8fbf9c"/>
+        <circle cx="24" cy="12" r="3.6" fill="#b8566b"/>
+        <circle cx="24" cy="12" r="1.5" fill="#c79a4b"/>
+      </svg>
+      <span>
+        <span class="bname">探索母亲的花园</span>
+        <span class="bsub">MOTHER'S GARDEN</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="/#overview">花园概览</a>
+      <a href="/#featured">花境精选</a>
+      <a href="/#updates">本周更新</a>
+      <a href="/#cats">分类入口</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">翻阅指南</a>
+      <a href="/#faq">常见问题</a>
+      <a href="/#comments">园丁评论</a>
+      <a href="/#news">花园资讯</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 104.24 10.24l4.26 4.26 1.42-1.42-4.26-4.26A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"/></svg>
+        <input type="search" id="searchInput" placeholder="搜索花卉、笔记…" aria-label="搜索花园条目">
+      </div>
+      <a class="btn-ghost" href="/#updates">订阅笔记</a>
+    </div>
+  </div>
+</header>
+
+<div class="container" id="top">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side-left" aria-label="频道索引">
+      <div class="panel">
+        <div class="panel-head">花园频道</div>
+        <ul class="chan-list">
+          <li><a href="/#cats"><span class="dot"></span>四季花境</a></li>
+          <li><a href="/#cats"><span class="dot"></span>球根与宿根</a></li>
+          <li><a href="/#cats"><span class="dot"></span>香草与药草</a></li>
+          <li><a href="/#cats"><span class="dot"></span>阳台盆栽</a></li>
+          <li><a href="/#cats"><span class="dot"></span>土壤与堆肥</a></li>
+          <li><a href="/#cats"><span class="dot"></span>修剪与扦插</a></li>
+          <li><a href="/#cats"><span class="dot"></span>老物件花园</a></li>
+          <li><a href="/#cats"><span class="dot"></span>花园手记</a></li>
+          <li><a href="/#cats"><span class="dot"></span>种子交换</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-head">快速定位</div>
+        <ul class="chan-list">
+          <li><a href="/#featured"><span class="dot"></span>本周 9 个花境条目</a></li>
+          <li><a href="/#timeline"><span class="dot"></span>花园月度时间线</a></li>
+          <li><a href="/#rank"><span class="dot"></span>笔记热读榜</a></li>
+          <li><a href="/#faq"><span class="dot"></span>新手常问 6 条</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main>
+
+      <!-- 首屏 -->
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-tag">家庭园艺 · 四季记录</span>
+            <h1 id="pageTitle">探索母亲的花园</h1>
+            <p class="hero-lead">一座种了二十一年的江南小院，被拆成 <strong>9 个花境条目、48 篇养护笔记与 6 段园丁访谈</strong>。从三月郁金香到十一月菊，这里记录每一株植物的来历、花期与失手。</p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="/#featured">翻阅花境精选</a>
+              <a class="btn-line" href="/#deep">读深度解析</a>
+            </div>
+            <div class="hero-stats">
+              <div><b>48</b>篇养护笔记</div>
+              <div><b>126</b>个植物条目</div>
+              <div><b>21</b>年花园记录</div>
+              <div><b>11-25</b>最近更新</div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 400 320" role="img">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#eaf2e4"/><stop offset="1" stop-color="#f7f1e4"/>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="400" height="320" rx="16" fill="url(#sky)"/>
+              <path d="M0 236 Q100 210 200 232 T400 224 V320 H0 Z" fill="#cfe0c6"/>
+              <path d="M0 262 Q120 244 220 262 T400 256 V320 H0 Z" fill="#a9c8a4"/>
+              <!-- 篱笆 -->
+              <g stroke="#c9b48a" stroke-width="6" stroke-linecap="round">
+                <line x1="30" y1="150" x2="30" y2="240"/>
+                <line x1="70" y1="144" x2="70" y2="236"/>
+                <line x1="110" y1="150" x2="110" y2="240"/>
+                <line x1="150" y1="144" x2="150" y2="236"/>
+              </g>
+              <g stroke="#dcc9a2" stroke-width="5" stroke-linecap="round">
+                <line x1="18" y1="176" x2="162" y2="170"/>
+                <line x1="18" y1="208" x2="162" y2="202"/>
+              </g>
+              <!-- 花丛 -->
+              <g>
+                <path d="M250 250 V190" stroke="#3d6b4a" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="250" cy="182" r="16" fill="#b8566b"/>
+                <circle cx="250" cy="182" r="6" fill="#f3dfe3"/>
+                <path d="M282 252 V206" stroke="#3d6b4a" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="282" cy="198" r="13" fill="#c79a4b"/>
+                <circle cx="282" cy="198" r="5" fill="#faf6ee"/>
+                <path d="M312 254 V212" stroke="#3d6b4a" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="312" cy="204" r="11" fill="#8fbf9c"/>
+                <path d="M338 256 V222" stroke="#3d6b4a" stroke-width="3.5" stroke-linecap="round"/>
+                <circle cx="338" cy="216" r="9" fill="#b8566b"/>
+              </g>
+              <!-- 叶子 -->
+              <g fill="#4a8a5c">
+                <ellipse cx="238" cy="216" rx="13" ry="6" transform="rotate(-24 238 216)"/>
+                <ellipse cx="264" cy="228" rx="13" ry="6" transform="rotate(22 264 228)"/>
+                <ellipse cx="298" cy="230" rx="12" ry="5.5" transform="rotate(-18 298 230)"/>
+                <ellipse cx="322" cy="238" rx="11" ry="5" transform="rotate(20 322 238)"/>
+              </g>
+              <!-- 水壶 -->
+              <g transform="translate(180,244)">
+                <rect x="0" y="8" width="46" height="34" rx="7" fill="#8fae9a"/>
+                <rect x="10" y="0" width="20" height="10" rx="4" fill="#7c9c88"/>
+                <path d="M46 16 l22 -10 4 8 -22 10z" fill="#8fae9a"/>
+                <rect x="14" y="18" width="18" height="4" rx="2" fill="#e4efe2" opacity=".7"/>
+              </g>
+              <circle cx="352" cy="52" r="22" fill="#f2e3e6" opacity=".8"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <div class="no-result" id="noResult">没有找到匹配的条目，试试「绣球」「香草」或「堆肥」。</div>
+
+      <!-- 1 主题领域概览 -->
+      <section class="section" id="overview">
+        <div class="sec-head">
+          <div class="sec-kicker">OVERVIEW</div>
+          <h2>花园概览 <span class="sub">这座院子到底种了些什么</span></h2>
+        </div>
+        <div class="overview" data-searchable>
+          <p><span class="lead-word">探索母亲的花园，</span>指的是江苏南部一座约 90 平方米的私家小院，从 2005 年起由母亲一人打理到现在。院子被分成前庭、侧廊、后畦三块，种植方向大致可以分为四类：以郁金香、洋水仙、风信子为主的球根花卉，以绣球、月季、铁线莲为主的木本与藤本花境，以迷迭香、薄荷、紫苏、罗勒为主的香草区，以及一块常年轮作的蔬菜小畦。每一类的养护节奏完全不同，这也是整个记录按季节分栏的原因。</p>
+          <p>内容层面，这里集合了 126 个植物条目档案、48 篇月度养护笔记、6 段与周边园丁的访谈，以及一组记录老物件与花园关系的实拍图集。条目档案写的是品种来历、花期区间、耐寒耐热表现和三次以上的失手记录；养护笔记写的是当月具体做了什么、花了多少时间、哪一步出了问题。像「无尽夏绣球调蓝」「银叶女贞扦插」「晚秋菊打顶」这类操作，都有对应的步骤与失败对照。</p>
+          <p>当前值得关注的几个方向：一是十月底到十一月中旬的球根定植窗口，郁金香与洋水仙的下种深度和低温春化差异；二是绣球花后修剪与来年花芽的关系，很多新手在这一步剪掉了明年的花；三是香草区越冬，迷迭香在长江下游的露地存活率其实很低。这些都在最近两周的笔记里有具体记录。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="section" id="featured">
+        <div class="sec-head">
+          <div class="sec-kicker">FEATURED</div>
+          <h2>花境精选 <span class="sub">9 个值得先看的条目</span></h2>
+          <p class="sec-intro">按花期、养护难度与记录完整度挑出，每条都附具体操作与失手经验。</p>
+        </div>
+        <div class="card-grid" id="featuredGrid">
+
+          <article class="card" data-searchable data-key="无尽夏绣球 调蓝 花后修剪">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan01/400/300" width="400" height="300" loading="lazy" alt="无尽夏绣球花境实拍，蓝紫色花球与青石小径">
+              <span class="badge">木本花境</span><span class="hot">9.2 分</span>
+            </div>
+            <div class="card-body">
+              <h3>无尽夏绣球：三年调蓝对照</h3>
+              <p class="desc">同一株分三枝，分别用硫酸铝、白醋和未处理做对照，记录 pH 变化与花色偏移。附花后修剪位置图解，避免剪掉来年花芽。</p>
+              <div class="tags"><span class="tag">调蓝</span><span class="tag">花后修剪</span><span class="tag rose">pH 值</span></div>
+              <div class="card-meta"><span>更新 11-18</span><span>阅读 3.4k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="郁金香 球根定植 春化">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan02/400/300" width="400" height="300" loading="lazy" alt="郁金香球根定植前的种球挑选与分级">
+              <span class="badge">球根花卉</span><span class="hot">8.9 分</span>
+            </div>
+            <div class="card-body">
+              <h3>郁金香定植：11 月的最后窗口</h3>
+              <p class="desc">长江下游露地定植郁金香的最晚时间、种球周长挑选标准，以及冰箱春化 6 周与自然低温的成活差异。</p>
+              <div class="tags"><span class="tag">球根定植</span><span class="tag">低温春化</span><span class="tag rose">种球分级</span></div>
+              <div class="card-meta"><span>更新 11-14</span><span>阅读 2.9k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="迷迭香 越冬 香草区">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan03/400/300" width="400" height="300" loading="lazy" alt="香草区迷迭香与薄荷盆栽排列">
+              <span class="badge">香草与药草</span><span class="hot">8.7 分</span>
+            </div>
+            <div class="card-body">
+              <h3>迷迭香越冬：露地还是搬进屋</h3>
+              <p class="desc">连续四年的越冬记录，露地存活率不到三成，控水加南向墙根能到六成。给出具体入室时间与浇水频率。</p>
+              <div class="tags"><span class="tag">越冬</span><span class="tag">控水</span><span class="tag rose">香草</span></div>
+              <div class="card-meta"><span>更新 11-21</span><span>阅读 2.1k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="银叶女贞 扦插 成活率">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan04/400/300" width="400" height="300" loading="lazy" alt="银叶女贞扦插苗在育苗盘中的生长状态">
+              <span class="badge">修剪与扦插</span><span class="hot">8.5 分</span>
+            </div>
+            <div class="card-body">
+              <h3>银叶女贞扦插：成活率对照</h3>
+              <p class="desc">嫩枝与半木质化枝条两组对比，基质用珍珠岩加蛭石，记录生根天数与移栽后的僵苗比例。</p>
+              <div class="tags"><span class="tag">扦插</span><span class="tag">基质配比</span><span class="tag rose">生根</span></div>
+              <div class="card-meta"><span>更新 11-25</span><span>阅读 1.6k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="堆肥 厨余 碳氮比">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan05/400/300" width="400" height="300" loading="lazy" alt="后院堆肥箱内的落叶与厨余分层">
+              <span class="badge">土壤与堆肥</span><span class="hot">8.4 分</span>
+            </div>
+            <div class="card-body">
+              <h3>厨余堆肥：碳氮比怎么算</h3>
+              <p class="desc">用落叶、咖啡渣和菜叶搭出接近 25:1 的碳氮比，翻堆频率与冬季低温期的延长处理，附异味排查清单。</p>
+              <div class="tags"><span class="tag">碳氮比</span><span class="tag">翻堆</span><span class="tag rose">异味</span></div>
+              <div class="card-meta"><span>更新 11-09</span><span>阅读 3.1k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="晚秋菊 打顶 花期">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan06/400/300" width="400" height="300" loading="lazy" alt="晚秋菊在陶盆中盛开，花瓣呈深黄色">
+              <span class="badge">四季花境</span><span class="hot">8.8 分</span>
+            </div>
+            <div class="card-body">
+              <h3>晚秋菊：两次打顶定花期</h3>
+              <p class="desc">六月与七月中旬各打顶一次，把花期从十月上旬推到十一月中。记录株高、分枝数与单株花量变化。</p>
+              <div class="tags"><span class="tag">打顶</span><span class="tag">花期调控</span><span class="tag rose">分枝</span></div>
+              <div class="card-meta"><span>更新 11-25</span><span>阅读 2.7k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="铁线莲 修剪组别 三类">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan07/400/300" width="400" height="300" loading="lazy" alt="铁线莲沿竹架攀爬，紫色花朵开放">
+              <span class="badge">藤本花境</span><span class="hot">8.6 分</span>
+            </div>
+            <div class="card-body">
+              <h3>铁线莲修剪组别：剪错就无花</h3>
+              <p class="desc">一类、二类、三类修剪的区别，以及常种的「总统」「如古」分别属于哪组，附冬末修剪的具体节点位置。</p>
+              <div class="tags"><span class="tag">修剪组别</span><span class="tag">藤本</span><span class="tag rose">冬末</span></div>
+              <div class="card-meta"><span>更新 11-11</span><span>阅读 2.3k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="阳台盆栽 配土 排水">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan08/400/300" width="400" height="300" loading="lazy" alt="阳台上的多盆香草与花卉盆栽排列">
+              <span class="badge">阳台盆栽</span><span class="hot">8.2 分</span>
+            </div>
+            <div class="card-body">
+              <h3>阳台盆栽配土：三种基础配方</h3>
+              <p class="desc">草花、木本、香草各一套配土比例，解决积水与板结。附换盆时机判断，看根是否从底孔钻出。</p>
+              <div class="tags"><span class="tag">配土</span><span class="tag">排水</span><span class="tag rose">换盆</span></div>
+              <div class="card-meta"><span>更新 11-06</span><span>阅读 1.9k</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-searchable data-key="老物件 花园 陶罐 石槽">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/muqin-huayuan09/400/300" width="400" height="300" loading="lazy" alt="旧陶罐与石槽在花园角落中种上多肉">
+              <span class="badge">老物件花园</span><span class="hot">8.3 分</span>
+            </div>
+            <div class="card-body">
+              <h3>旧陶罐与石槽：改造成种植器</h3>
+              <p class="desc">淘来的裂口陶罐怎么钻孔排水，石槽适合种多肉还是蕨类。记录三年使用后的风化与苔藓变化。</p>
+              <div class="tags"><span class="tag">旧物改造</span><span class="tag">排水孔</span><span class="tag rose">多肉</span></div>
+              <div class="card-meta"><span>更新 10-30</span><span>阅读 1.4k</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="section" id="updates">
+        <div class="sec-head">
+          <div class="sec-kicker">UPDATES</div>
+          <h2>本周更新 <span class="sub">11 月 19 日至 11 月 25 日</span></h2>
+        </div>
+        <div class="updates">
+          <div class="upd-row" data-searchable data-key="银叶女贞 扦插">
+            <span class="upd-time">今天 09:30</span>
+            <span class="upd-main"><b>银叶女贞扦插对照</b> <span>— 半木质化枝条组第 18 天生根，嫩枝组仍无反应</span></span>
+            <span class="upd-type">新笔记</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="晚秋菊 打顶">
+            <span class="upd-time">今天 08:12</span>
+            <span class="upd-main"><b>晚秋菊二次打顶记录</b> <span>— 补上株高与分枝数据，单株花量比去年多 11 朵</span></span>
+            <span class="upd-type">条目更新</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="绣球 修剪">
+            <span class="upd-time">昨天 21:10</span>
+            <span class="upd-main"><b>无尽夏绣球花后修剪位置图</b> <span>— 新增三张节点特写，标出可剪与不可剪处</span></span>
+            <span class="upd-type">图文补充</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="郁金香 定植">
+            <span class="upd-time">昨天 16:40</span>
+            <span class="upd-main"><b>郁金香定植进度</b> <span>— 前庭 120 球全部下种，覆土 12 厘米，标注品种行</span></span>
+            <span class="upd-type">养护日志</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="堆肥 冬季">
+            <span class="upd-time">11 月 23 日</span>
+            <span class="upd-main"><b>冬季堆肥翻堆间隔调整</b> <span>— 由 7 天改为 12 天，箱内温度稳定在 42℃</span></span>
+            <span class="upd-type">养护日志</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="迷迭香 入室">
+            <span class="upd-time">11 月 22 日</span>
+            <span class="upd-main"><b>迷迭香入室时间确认</b> <span>— 夜间低于 5℃ 前搬入，今年定在 11 月 28 日</span></span>
+            <span class="upd-type">提醒</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="铁线莲 冬剪">
+            <span class="upd-time">11 月 21 日</span>
+            <span class="upd-main"><b>铁线莲三类品种冬剪示意</b> <span>— 补上「如古」留 30 厘米重剪的实测结果</span></span>
+            <span class="upd-type">条目更新</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="种子交换 社区">
+            <span class="upd-time">11 月 20 日</span>
+            <span class="upd-main"><b>秋季种子交换名单</b> <span>— 已收到 23 份，含波斯菊、紫苏、琉璃苣</span></span>
+            <span class="upd-type">社区</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="访谈 园丁">
+            <span class="upd-time">11 月 19 日</span>
+            <span class="upd-main"><b>邻居陈阿姨访谈上线</b> <span>— 谈三十年只种月季的取舍与黑斑病防治</span></span>
+            <span class="upd-type">访谈</span>
+          </div>
+          <div class="upd-row" data-searchable data-key="图集 实拍">
+            <span class="upd-time">11 月 19 日</span>
+            <span class="upd-main"><b>霜降后花园实拍 18 张</b> <span>— 记录菊、观赏草与结霜的叶片细节</span></span>
+            <span class="upd-type">图集</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="section" id="cats">
+        <div class="sec-head">
+          <div class="sec-kicker">CATEGORIES</div>
+          <h2>分类入口 <span class="sub">按种植方向找条目</span></h2>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="/#featured" data-searchable data-key="四季花境 花期">
+            <b>四季花境</b><span>春球根、夏绣球、秋菊、冬观枝，按花期排布的花坛结构</span><span class="cnt">32 条</span>
+          </a>
+          <a class="cat-item" href="/#featured" data-searchable data-key="球根与宿根 郁金香 洋水仙">
+            <b>球根与宿根</b><span>郁金香、洋水仙、风信子、萱草的下种与复花</span><span class="cnt">24 条</span>
+          </a>
+          <a class="cat-item" href="/#featured" data-searchable data-key="香草与药草 迷迭香 薄荷">
+            <b>香草与药草</b><span>迷迭香、薄荷、紫苏、罗勒的采收与越冬</span><span class="cnt">19 条</span>
+          </a>
+          <a class="cat-item" href="/#featured" data-searchable data-key="阳台盆栽 配土 换盆">
+            <b>阳台盆栽</b><span>小空间配土、控水、换盆与光照安排</span><span class="cnt">16 条</span>
+          </a>
+          <a class="cat-item" href="/#featured" data-searchable data-key="土壤与堆肥 碳氮比">
+            <b>土壤与堆肥</b><span>厨余堆肥、落叶腐叶土、土壤 pH 调整</span><span class="cnt">12 条</span>
+          </a>
+          <a class="cat-item" href="/#featured" data-searchable data-key="修剪与扦插 生根">
+            <b>修剪与扦插</b><span>花后修剪、冬剪组别、嫩枝与硬枝扦插</span><span class="cnt">15 条</span>
+          </a>
+          <a class="cat-item" href="/#featured" data-searchable data-key="老物件花园 陶罐 石槽">
+            <b>老物件花园</b><span>陶罐、石槽、旧木箱改造成种植器的做法</span><span class="cnt">8 条</span>
+          </a>
+          <a class="cat-item" href="/#comments" data-searchable data-key="花园手记 种子交换">
+            <b>花园手记</b><span>月度手记、种子交换、园丁访谈与失败记录</span><span class="cnt">27 条</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="section" id="deep">
+        <div class="sec-head">
+          <div class="sec-kicker">IN DEPTH</div>
+          <h2>深度解析：一座小院的四季怎么排 <span class="sub">以花期与养护冲突为线索</span></h2>
+        </div>
+        <div class="article" data-searchable>
+          <p>小院种植最容易犯的错，是只在春天买花。真正决定一座 90 平方米院子能不能四季有看头的，是花期表的排布，以及养护动作在时间上会不会撞车。探索母亲的花园这二十一年，最后稳定下来的其实是一套很朴素的节奏：每个季节有一个主角，主角周围配两到三种过渡植物，剩下的空地留给轮作和休整。</p>
+
+          <h3>一、花期表不是按月份排，而是按「空窗」排</h3>
+          <p>多数人做花期表是从三月郁金香开始往后填，结果每年六月底到七月初出现一段明显的空窗：春花谢了，绣球刚起花苞，菊还没打顶。这座院子的处理办法是在侧廊补种萱草与松果菊，这两种在六月中到七月上旬接力，正好填上空档。类似的空窗还有九月中下旬，用观赏草和紫菀补上。</p>
+          <p>具体到条目，可以对照以下四段：</p>
+          <ul>
+            <li><b>三月至五月：</b>郁金香、洋水仙、风信子三批球根错开下种，前后能撑五十天左右。</li>
+            <li><b>六月至八月：</b>无尽夏绣球为主，铁线莲「总统」在六月上旬开第一波，萱草与松果菊填空窗。</li>
+            <li><b>九月至十一月：</b>晚秋菊两次打顶后推到十一月中，紫菀与观赏草提供质感。</li>
+            <li><b>十二月至二月：</b>观枝与常绿结构，银叶女贞、南天竹、苔藓与石槽。</li>
+          </ul>
+
+          <h3>二、养护冲突才是真正的难点</h3>
+          <p>花期排得再漂亮，如果两个关键动作撞在同一周，人手不够就会有一边被牺牲。这座院子最典型的冲突发生在十一月：球根定植的最后窗口、绣球的花后整理、迷迭香的入室判断，三件事挤在一起。</p>
+          <div class="compare">
+            <div class="compare-panel">
+              <h4>优先做：球根定植</h4>
+              <ul>
+                <li>郁金香需低温春化，错过十一月下旬就只能冰箱处理</li>
+                <li>下种深度约为球径的 2.5 倍，覆土后浇透一次</li>
+                <li>种球周长 11 厘米以上复花率明显更高</li>
+              </ul>
+            </div>
+            <div class="compare-panel">
+              <h4>可后延：绣球整理</h4>
+              <ul>
+                <li>无尽夏属老枝开花，重剪会剪掉来年花芽</li>
+                <li>十一月只做残花与病枝清理，结构修剪留到三月</li>
+                <li>调蓝用的硫酸铝此时停用，避免伤根</li>
+              </ul>
+            </div>
+          </div>
+          <p>迷迭香的入室判断则看夜间温度，连续三夜低于 5℃ 前搬入即可，不必抢在球根定植同一周。把这三件事按「不可逆程度」排序，冲突就解开了：定植窗口不可逆，修剪可以等，入室看天气。</p>
+
+          <h3>三、判断一个条目值不值得种，看三个维度</h3>
+          <p>院里 126 个条目并不是每个都成功。长期记录下来，判断一个新品种值不值得投入，主要看三件事：</p>
+          <ul>
+            <li><b>本地气候匹配度：</b>迷迭香在长江下游露地越冬存活率不到三成，这就是不匹配；银叶女贞则几乎不用管。</li>
+            <li><b>养护动作的可替代性：</b>需要每周调 pH 的绣球，如果主人出差频繁，就不如换成花石榴。</li>
+            <li><b>失手后的恢复成本：</b>铁线莲剪错组别，可能整年无花；菊打顶过头只是花量减少，风险低得多。</li>
+          </ul>
+          <div class="note">小院的经验是：先种三类「容错高」的植物把结构撑起来，再拿不超过两成的面积去试新条目。试错面积控制住，花园整体就不会因为一次失败而空掉。</div>
+
+          <h3>四、土壤与堆肥决定上限</h3>
+          <p>花境好不好看，前三年看品种，三年后看土。院里的厨余堆肥坚持了九年，碳氮比大致控制在 25:1，落叶与咖啡渣算碳，菜叶与草屑算氮。冬季低温期翻堆间隔从 7 天延长到 12 天，箱内温度仍能维持在 42℃ 左右，说明菌群活跃度够。堆肥完全腐熟后按三成比例混入种植穴，绣球与铁线莲的根系明显更壮。</p>
+          <p>需要提醒的是，堆肥不是越多越好。香草区的迷迭香与百里香偏好贫瘠、排水好的介质，堆肥比例过高反而容易烂根。这也是为什么院里的配土按区域分开：花境用肥土，香草用瘦土。</p>
+
+          <h3>五、老物件是结构，不是装饰</h3>
+          <p>院里的陶罐、石槽、旧木箱并不只是摆着好看。陶罐裂口后钻孔做排水，种多肉与护盆草；石槽因为保温性好，冬天苔藓反而更绿；旧木箱抬高后做育苗床，减少弯腰。这些物件把花园的纵向层次拉开，也让冬季观枝期不至于太空。三年使用下来，陶罐表面长出的苔藓与风化痕迹，本身就是记录的一部分。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="section" id="guide">
+        <div class="sec-head">
+          <div class="sec-kicker">GUIDE</div>
+          <h2>翻阅指南 <span class="sub">先看什么，怎么判断值不值得花时间</span></h2>
+          <p class="sec-intro">按内容消费的顺序给出路径，不是页面操作说明。</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h4>先看自己的季节</h4>
+            <p>如果现在是十一月，直接跳到球根定植、绣球整理、香草入室三条，其他季节的条目先放着。花园内容有强时效，看错季节等于白看。</p>
+          </div>
+          <div class="step">
+            <h4>再看气候带是否一致</h4>
+            <p>每条笔记开头会写种植地气候，长江下游的经验搬到北方或华南，结论可能完全反过来。先确认气候带，再读操作细节。</p>
+          </div>
+          <div class="step">
+            <h4>判断条目看「失手记录」</h4>
+            <p>只写成功的笔记参考价值有限。带失败对照、写了具体死亡率与恢复过程的条目，才值得花时间细读。</p>
+          </div>
+          <div class="step">
+            <h4>同类条目横向对比</h4>
+            <p>比如绣球调蓝，把硫酸铝、白醋、未处理三组放在一起看，比单看一篇结论更可靠。院里大部分条目都做了这种对照。</p>
+          </div>
+          <div class="step">
+            <h4>把操作拆成可执行的一步</h4>
+            <p>读完一条，先只做其中风险最低的一步，观察两周再决定是否继续。花园试错成本低，但一次全做容易看不出是哪一步起了作用。</p>
+          </div>
+          <div class="step">
+            <h4>记录自己的版本</h4>
+            <p>院里的笔记之所以能积累二十一年，是因为每年都在旧条目上补数据。读者也可以从一条开始，记下自己院子的日期与结果。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="section" id="faq">
+        <div class="sec-head">
+          <div class="sec-kicker">FAQ</div>
+          <h2>常见问题 <span class="sub">新手最常问的 6 条</span></h2>
+        </div>
+        <div class="faq">
+          <details data-searchable data-key="郁金香 什么时候种">
+            <summary>郁金香在长江下游一般什么时候下种最合适？</summary>
+            <div class="a">露地定植的窗口大致是十一月上旬到十一月下旬，土壤温度降到 12℃ 以下就可以下种。最晚不要超过十一月底，否则低温春化时间不够，来年容易出现盲花或花茎过短。如果错过，可以把种球放冰箱冷藏室 6 周再种，但要避开与水果同放。</div>
+          </details>
+          <details data-searchable data-key="绣球 调蓝 硫酸铝">
+            <summary>无尽夏绣球调蓝，硫酸铝和白醋有什么区别？</summary>
+            <div class="a">硫酸铝直接提供铝离子，见效快，但浓度过高会伤根，院里的做法是每升水加 2 克，半月一次，连用三次。白醋是降低土壤 pH，让土里原有的铝释放出来，效果温和但慢，适合 pH 偏中性的土。三年对照下来，硫酸铝组花色偏深蓝，白醋组偏蓝紫，未处理组仍是粉色。</div>
+          </details>
+          <details data-searchable data-key="铁线莲 修剪 组别">
+            <summary>铁线莲一类、二类、三类修剪到底怎么分？</summary>
+            <div class="a">一类是早花种，只在花后轻度整理，绝不重剪；二类是春季老枝与夏季新枝都开花，冬末剪到保留 1 米左右；三类是晚花种，冬末重剪到离地 30 厘米。常种的「总统」属二类，「如古」属三类。剪错组别最直接的后果就是当年无花。</div>
+          </details>
+          <details data-searchable data-key="迷迭香 越冬 存活">
+            <summary>迷迭香在长江下游能露地越冬吗？</summary>
+            <div class="a">能活，但概率不高。连续四年记录，纯露地存活率不到三成，主要死于冬季积水与霜冻后的根系腐烂。南向墙根、控水、覆盖松针能把存活率提到六成左右。更稳妥的做法是夜间低于 5℃ 前搬入室内南窗，保持通风，浇水频率降到两周一次。</div>
+          </details>
+          <details data-searchable data-key="厨余堆肥 异味">
+            <summary>厨余堆肥有异味，是哪里出了问题？</summary>
+            <div class="a">异味通常来自两个原因：氮料过多或含水率过高。菜叶、果皮加太多而落叶、纸屑不足，碳氮比失衡就会发臭。院里的做法是按体积大约三份碳料配一份氮料，含水率控制在握成团不滴水的程度，出现异味时立即加干落叶并翻堆。</div>
+          </details>
+          <details data-searchable data-key="第一次 新手 从哪开始">
+            <summary>第一次打理花园，从哪个条目开始看比较好？</summary>
+            <div class="a">建议从「阳台盆栽配土」和「郁金香定植」两条入手。前者决定所有后续种植的基础，后者是秋季最容易见效、失败成本也最低的入门操作。先建立配土和定植两个基本动作，再扩展到绣球与香草，节奏会稳很多。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="section" id="comments">
+        <div class="sec-head">
+          <div class="sec-kicker">COMMENTS</div>
+          <h2>园丁评论 <span class="sub">来自读者的 16 条留言</span></h2>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="cmt-top"><span class="avatar">林</span><b>林间小径</b><time>11-25 10:22</time></div><p>绣球那篇三年调蓝对照太实用了，我按硫酸铝浓度试了一次，花色确实比去年深。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">陈</span><b>陈小满</b><time>11-25 09:05</time></div><p>十一月球根定植的时间点写得很明确，之前一直拖到十二月才种，难怪每年盲花。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">阿</span><b>阿柚的花台</b><time>11-24 22:47</time></div><p>迷迭香存活率不到三成这个数据有点劝退，不过南墙根加控水确实能救回来几盆。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">禾</span><b>禾木木</b><time>11-24 20:13</time></div><p>铁线莲剪错组别那段说到痛处，我去年把「总统」重剪了，今年真的一朵都没开。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">南</span><b>南风知我意</b><time>11-24 15:36</time></div><p>堆肥异味排查清单存了，我家厨余堆肥一直有股酸味，估计是氮料放多了。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">周</span><b>周阿姨的院子</b><time>11-23 19:58</time></div><p>晚秋菊两次打顶的记录很细，不过我觉得株高数据还可以再补一补不同品种的差异。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">小</span><b>小满种花</b><time>11-23 11:20</time></div><p>老物件改造那篇的陶罐钻孔方法试过了，钻头要慢速加水，不然真的会裂。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">沐</span><b>沐沐</b><time>11-22 21:04</time></div><p>香草区配土偏瘦这点很多人不写，我照肥土种迷迭香，一个夏天烂了三盆。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">顾</span><b>顾青禾</b><time>11-22 16:33</time></div><p>想看更多关于洋水仙复花的记录，球根类里这块好像还比较少。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">夜</span><b>夜航船</b><time>11-21 23:41</time></div><p>深度解析里按空窗排花期这个说法挺新鲜，比按月份排更贴合实际。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">彭</span><b>彭小园</b><time>11-21 14:09</time></div><p>银叶女贞扦插的生根天数和我这边差不多，半木质化确实比嫩枝稳。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">桃</span><b>桃夭</b><time>11-20 19:52</time></div><p>阳台配土三套配方很实用，就是希望能标注一下南方梅雨季的调整方式。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">许</span><b>许多多种花</b><time>11-20 10:18</time></div><p>陈阿姨访谈读了两遍，三十年只种月季的黑斑病防治经验比很多教程都实在。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">沈</span><b>沈家小院</b><time>11-19 22:30</time></div><p>霜降实拍那组图很有味道，观赏草结霜的细节平时不太会注意到。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">何</span><b>何须浅碧</b><time>11-19 17:06</time></div><p>整体内容不错，但十一月更新集中在球根和绣球，紫菀那部分希望能补一补。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar">钟</span><b>钟小满</b><time>11-19 09:44</time></div><p>新手从配土和郁金香入手这个建议很中肯，我照这个顺序来的，没怎么走弯路。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="section" id="news">
+        <div class="sec-head">
+          <div class="sec-kicker">NEWS</div>
+          <h2>花园资讯 <span class="sub">近一个月的具体动态</span></h2>
+        </div>
+        <div class="news-list">
+          <article class="news" data-searchable data-key="霜降 实拍 图集">
+            <img src="https://picsum.photos/seed/muqin-huayuan10/600/400" width="600" height="400" loading="lazy" alt="霜降后花园里的观赏草与结霜叶片">
+            <div>
+              <h4>霜降后花园实拍 18 张上线</h4>
+              <p>记录菊、观赏草与结霜叶片的细节，附拍摄时间与光照说明。</p>
+              <time>2026-11-19</time>
+            </div>
+          </article>
+          <article class="news" data-searchable data-key="种子交换 名单">
+            <img src="https://picsum.photos/seed/muqin-huayuan11/600/400" width="600" height="400" loading="lazy" alt="秋季种子交换桌上的纸包与标签">
+            <div>
+              <h4>秋季种子交换收到 23 份</h4>
+              <p>含波斯菊、紫苏、琉璃苣与两种老品种菊，名单已整理。</p>
+              <time>2026-11-20</time>
+            </div>
+          </article>
+          <article class="news" data-searchable data-key="访谈 月季 黑斑病">
+            <img src="https://picsum.photos/seed/muqin-huayuan12/600/400" width="600" height="400" loading="lazy" alt="邻居陈阿姨的月季花墙与修剪工具">
+            <div>
+              <h4>陈阿姨访谈：三十年只种月季</h4>
+              <p>谈黑斑病防治、冬剪时机与只种一类植物的取舍。</p>
+              <time>2026-11-19</time>
+            </div>
+          </article>
+          <article class="news" data-searchable data-key="郁金香 定植 进度">
+            <img src="https://picsum.photos/seed/muqin-huayuan13/600/400" width="600" height="400" loading="lazy" alt="前庭郁金香种球下种与品种行标">
+            <div>
+              <h4>前庭 120 球郁金香完成下种</h4>
+              <p>覆土 12 厘米，按品种分三行，附种球周长记录表。</p>
+              <time>2026-11-24</time>
+            </div>
+          </article>
+          <article class="news" data-searchable data-key="堆肥 冬季 翻堆">
+            <img src="https://picsum.photos/seed/muqin-huayuan14/600/400" width="600" height="400" loading="lazy" alt="冬季堆肥箱内部温度计与翻堆工具">
+            <div>
+              <h4>冬季堆肥翻堆间隔调整为 12 天</h4>
+              <p>箱内温度稳定在 42℃，含水率与碳氮比数据同步更新。</p>
+              <time>2026-11-23</time>
+            </div>
+          </article>
+          <article class="news" data-searchable data-key="香草 入室 提醒">
+            <img src="https://picsum.photos/seed/muqin-huayuan15/600/400" width="600" height="400" loading="lazy" alt="准备搬入室内的迷迭香与百里香盆栽">
+            <div>
+              <h4>香草入室提醒：11 月 28 日前完成</h4>
+              <p>依据连续三夜低于 5℃ 的判断，附入室后的浇水频率建议。</p>
+              <time>2026-11-22</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="section" id="reco">
+        <div class="sec-head">
+          <div class="sec-kicker">RELATED</div>
+          <h2>相关推荐 <span class="sub">延伸方向与具体条目</span></h2>
+        </div>
+        <div class="reco">
+          <a href="/#featured"><b>洋水仙复花</b> · 三年复花率对照</a>
+          <a href="/#featured"><b>紫菀与观赏草</b> · 九月空窗补位</a>
+          <a href="/#featured"><b>萱草</b> · 六月过渡植物选择</a>
+          <a href="/#featured"><b>松果菊</b> · 耐热与自播能力</a>
+          <a href="/#deep"><b>花期表排布</b> · 按空窗而非月份</a>
+          <a href="/#deep"><b>土壤 pH 调整</b> · 绣球与香草差异</a>
+          <a href="/#faq"><b>球根春化</b> · 冰箱处理 6 周</a>
+          <a href="/#timeline"><b>花园月度时间线</b> · 全年动作清单</a>
+        </div>
+      </section>
+
+      <!-- 11 时间线 -->
+      <section class="section" id="timeline">
+        <div class="sec-head">
+          <div class="sec-kicker">TIMELINE</div>
+          <h2>花园月度时间线 <span class="sub">十一月到次年二月</span></h2>
+        </div>
+        <div class="timeline">
+          <ul class="tl">
+            <li><time>2026-11-25</time><b>银叶女贞扦插满 18 天</b>半木质化组生根，嫩枝组继续观察，基质保持微湿。</li>
+            <li><time>2026-11-24</time><b>郁金香定植完成</b>前庭 120 球按品种分行下种，覆土 12 厘米，浇透一次。</li>
+            <li><time>2026-11-23</time><b>冬季堆肥翻堆</b>间隔延长至 12 天，箱内温度 42℃，加干落叶调节含水率。</li>
+            <li><time>2026-11-21</time><b>晚秋菊残花清理</b>保留茎秆至来年三月，不做重剪，避免冻伤基部。</li>
+            <li><time>2026-11-18</time><b>绣球花后整理</b>只清残花与病枝，调蓝药剂停用，结构修剪推迟到三月。</li>
+            <li><time>2026-11-28</time><b>香草入室计划</b>迷迭香、百里香搬入南窗，浇水频率降至两周一次。</li>
+            <li><time>2026-12-10</time><b>银叶女贞移栽</b>生根苗上盆，配土按木本比例，缓苗两周后见光。</li>
+            <li><time>2027-01-05</time><b>铁线莲冬剪</b>三类品种重剪至 30 厘米，二类保留 1 米左右。</li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右栏 -->
+    <aside class="side-right" aria-label="辅助栏">
+      <div class="panel" id="rank">
+        <div class="panel-head">笔记热读榜</div>
+        <ol class="rank-list">
+          <li><a href="/#featured">无尽夏绣球：三年调蓝对照<span class="r-meta">阅读 3.4k · 9.2 分</span></a></li>
+          <li><a href="/#featured">厨余堆肥：碳氮比怎么算<span class="r-meta">阅读 3.1k · 8.4 分</span></a></li>
+          <li><a href="/#featured">郁金香定植：11 月的最后窗口<span class="r-meta">阅读 2.9k · 8.9 分</span></a></li>
+          <li><a href="/#featured">晚秋菊：两次打顶定花期<span class="r-meta">阅读 2.7k · 8.8 分</span></a></li>
+          <li><a href="/#featured">铁线莲修剪组别：剪错就无花<span class="r-meta">阅读 2.3k · 8.6 分</span></a></li>
+          <li><a href="/#featured">迷迭香越冬：露地还是搬进屋<span class="r-meta">阅读 2.1k · 8.7 分</span></a></li>
+          <li><a href="/#featured">阳台盆栽配土：三种基础配方<span class="r-meta">阅读 1.9k · 8.2 分</span></a></li>
+        </ol>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">花园实拍</div>
+        <div class="mini-gallery">
+          <figure><img src="https://picsum.photos/seed/muqin-huayuan16/400/600" width="400" height="600" loading="lazy" alt="无尽夏绣球蓝紫色花球特写"><figcaption>无尽夏绣球</figcaption></figure>
+          <figure><img src="https://picsum.photos/seed/muqin-huayuan17/400/600" width="400" height="600" loading="lazy" alt="晚秋菊深黄色花瓣在晨光中"><figcaption>晚秋菊</figcaption></figure>
+          <figure><img src="https://picsum.photos/seed/muqin-huayuan18/400/600" width="400" height="600" loading="lazy" alt="香草区迷迭香枝条与花"><figcaption>迷迭香</figcaption></figure>
+          <figure><img src="https://picsum.photos/seed/muqin-huayuan19/400/600" width="400" height="600" loading="lazy" alt="旧陶罐改造后种上的多肉与苔藓"><figcaption>旧陶罐改造</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">记录说明</div>
+        <div class="note-box">
+          <p><b>种植地：</b>江苏南部，长江下游，冬季最低约 −6℃。</p>
+          <p><b>记录方式：</b>按月养护笔记 + 植物条目档案，每年在旧条目上补数据。</p>
+          <p><b>更新时间：</b>每周二、周五更新，本月最近一次为 11 月 25 日。</p>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div class="fb-name">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#2f5c3f"/>
+          <path d="M24 40V22" stroke="#cfe4c7" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 26c-6 0-10-4-10-9 5-1 10 2 10 9z" fill="#8fbf9c"/>
+          <path d="M24 22c6-1 10-5 9-10-5-1-9 3-9 10z" fill="#e4efe2"/>
+          <circle cx="24" cy="12" r="3.6" fill="#c79a4b"/>
+        </svg>
+        探索母亲的花园
+      </div>
+      <p>一座江南小院的二十一年种植记录。以花期与养护冲突为线索，整理植物条目、月度笔记与园丁访谈。</p>
+      <p>内容为长期记录整理，具体操作请结合本地气候与土壤条件判断。</p>
+    </div>
+    <div class="foot-col">
+      <h4>种植方向</h4>
+      <ul>
+        <li><a href="/#cats">四季花境</a></li>
+        <li><a href="/#cats">球根与宿根</a></li>
+        <li><a href="/#cats">香草与药草</a></li>
+        <li><a href="/#cats">阳台盆栽</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>养护技术</h4>
+      <ul>
+        <li><a href="/#cats">土壤与堆肥</a></li>
+        <li><a href="/#cats">修剪与扦插</a></li>
+        <li><a href="/#cats">老物件花园</a></li>
+        <li><a href="/#timeline">月度时间线</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>栏目</h4>
+      <ul>
+        <li><a href="/#featured">花境精选</a></li>
+        <li><a href="/#updates">本周更新</a></li>
+        <li><a href="/#deep">深度解析</a></li>
+        <li><a href="/#faq">常见问题</a></li>
+        <li><a href="/#comments">园丁评论</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>探索母亲的花园</span><span>·</span><span>家庭园艺长期记录</span><span>·</span><span>数据截至 2026-11-25</span><span>·</span><span>内容仅供参考，种植请因地制宜</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var items = Array.prototype.slice.call(document.querySelectorAll('[data-searchable]'));
+  if(!input) return;
+
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function run(){
+    var q = norm(input.value);
+    var hit = 0;
+    items.forEach(function(el){
+      if(!q){ el.classList.remove('hidden'); return; }
+      var hay = norm(el.getAttribute('data-key') || '') + norm(el.textContent);
+      var ok = hay.indexOf(q) !== -1;
+      el.classList.toggle('hidden', !ok);
+      if(ok) hit++;
+    });
+    // 卡片整体隐藏时，其父容器也要能正常折叠
+    document.querySelectorAll('.card').forEach(function(card){
+      var body = card.querySelector('.card-body');
+      if(!body) return;
+    });
+    noResult.classList.toggle('on', q !== '' && hit === 0);
+  }
+
+  input.addEventListener('input', run);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ input.value=''; run(); input.blur(); }
+  });
+
+  // 键盘可达的频道/推荐链接已在 HTML 中，无需额外脚本
+})();
+</script>
+
+</body>
+        </html>
